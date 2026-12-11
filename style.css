@@ -7,12 +7,12 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f5f5f5;
+    background: #bd1717;
 }
 
 header {
     background: #111;
-    color: white;
+    color: rgb(175, 32, 32);
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
@@ -38,7 +38,7 @@ nav a:hover {
     justify-content: space-around;
     align-items: center;
     padding: 70px 8%;
-    background: white;
+    background: rgb(150, 31, 31);
 }
 
 .content h1 {
